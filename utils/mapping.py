@@ -13,7 +13,7 @@ def variables(df_final, df_all):
         'Solar_radn': 'shortwave_flux_in_air|downwelling_photosynthetic_radiance_in_sea_water|photosynthetically_active_radiation|solar|photon',
         'Visibility': 'visibility',
         'Water_level': 'river_level|sea_floor_depth_below_sea_surface|sea_surface_height|water_level|water_surface_height',
-        'Waves': 'wave',
+        'Waves': '(?<![a-zA-Z])wave',
         'Currents': 'sea_water_velocity|current|sea_water_speed|sea_water_to_direction',
         'Turbidity': 'turbidity',
         'DO': 'oxygen',
